@@ -2,13 +2,15 @@ import React from "react";
 
 // Components
 import Hero from "@/components/features/home/hero/Hero";
-import Tournaments from "@/components/features/home/tournaments/Tournaments";
+import News from "@/components/features/home/news/News";
+// import Tournaments from "@/components/features/home/tournaments/Tournaments";
 
 const HomePage: React.FC = () => {
     return (
         <main>
             <Hero />
-            <Tournaments />
+            <News />
+            {/* <Tournaments /> */}
         </main>
     );
 };

@@ -1,0 +1,12 @@
+@keyframes heroZoom {
+    from {
+        transform: scale(1);
+    }
+    to {
+        transform: scale(1.1);
+    }
+}
+
+.swiper-slide-active .hero-bg {
+    animation: heroZoom 2s linear forwards;
+}

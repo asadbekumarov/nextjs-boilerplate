@@ -7,6 +7,8 @@ import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import { setRequestLocale } from "next-intl/server";
+import Header from "@/components/layout/header/Header";
+import "./../../../globals.css";
 
 export const metadata: Metadata = {
     title: "Next.js Boilerplate by JasurCoder",
@@ -31,6 +33,7 @@ export default async function RootLayout({
         <html lang={locale}>
             <body>
                 <NextIntlClientProvider>
+                    <Header />
                     <Providers>{children}</Providers>
                 </NextIntlClientProvider>
             </body>
